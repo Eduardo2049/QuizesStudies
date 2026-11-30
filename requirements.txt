@@ -7,7 +7,7 @@ psycopg2-binary==2.9.10
 python-dotenv==1.2.4
 
 # Extração de texto de PDF
-pdfplumber==0.11.10
+pdfplumber==0.11.11
 
 # Extração de texto de DOCX
 python-docx==1.1.2
